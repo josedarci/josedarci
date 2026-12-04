@@ -39,10 +39,9 @@
 ## ⚙️ &nbsp;GitHub Analytics
 
 <p align="left">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=josedarci&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&cache_seconds=86400" alt="José Darci stats"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josedarci&layout=compact&theme=vision-friendly-dark&cache_seconds=86400" alt="José Darci most languages"/>
+<img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=josedarci&show_icons=true&theme=vision-friendly-dark&include_all_commits=true" alt="José Darci stats"/>
+<img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=josedarci&layout=compact&theme=vision-friendly-dark" alt="José Darci most languages"/>
 </p>
-
 <br><br>
 
 ## 👨🏽‍🦲 &nbsp;Social Links
