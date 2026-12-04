@@ -48,14 +48,7 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175em" src="https://streak-stats.demolab.com?user=josedarci&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
-  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=josedarci&theme=tokyonight" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=josedarci&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://streak-stats.demolab.com?user=josedarci&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
 </div>
 
 <br/>
